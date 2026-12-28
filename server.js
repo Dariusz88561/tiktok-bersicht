@@ -96,6 +96,10 @@ http.createServer(async (req, res) => {
 <p>Sieh Follower, Likes und deine neuesten Videos. Du meldest dich direkt bei TikTok an, wir sehen dein Passwort nie.</p>
 <p><a class="btn" href="/login">Mit TikTok anmelden</a></p><p><a href="/demo">Demo ansehen</a></p>`));
     }
+    if (url.pathname === '/tiktokB3znKnedCHUsRaZEgXREKqZEMXpi1fXH.txt') {
+      res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8' });
+      return res.end('tiktok-developers-site-verification=B3znKnedCHUsRaZEgXREKqZEMXpi1fXH');
+    }
     if (url.pathname === '/demo') {
       return send(dashboard(
         { display_name: 'Beispielkonto', username: 'beispiel', follower_count: 12840, following_count: 312, likes_count: 98500, video_count: 2 },
